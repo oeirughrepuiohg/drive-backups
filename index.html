@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drive Backups</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f8;
+      --text: #1b1f23;
+      --muted: #55606e;
+      --link: #0b57d0;
+      --rule: #d5dbe1;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --text: #e8eaed;
+        --muted: #a7b0ba;
+        --link: #8ab4f8;
+        --rule: #30363d;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3rem;
+    }
+
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 1rem; font-size: 2rem; }
+    h2 { margin: 2rem 0 0.5rem; font-size: 1.25rem; }
+    p { margin: 0.75rem 0; }
+    ul { margin: 0.75rem 0; padding-left: 1.25rem; }
+    li + li { margin-top: 0.5rem; }
+
+    a {
+      color: var(--link);
+      text-underline-offset: 0.15em;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Drive Backups</h1>
+    <p>Drive Backups is a personal, non-commercial tool that backs up its owner's own computer to their own Google Drive. It is not offered to the public and has no sign-up.</p>
+
+    <h2>How it works</h2>
+    <ul>
+      <li>It uses the open-source programs rclone and restic.</li>
+      <li>Backups are encrypted on the computer before upload.</li>
+      <li>The sign-in token is stored only on the owner's computer.</li>
+      <li>It requests only the Google Drive scope <code>https://www.googleapis.com/auth/drive.file</code>. It can only see and change files it created itself or that were opened with it, not the rest of the Drive.</li>
+      <li>Data is kept until the owner deletes the backups. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>Privacy</h2>
+    <p>The tool has no server, analytics, ads or tracking. No data is collected, sold or shared with third parties; data goes only between the owner's computer and Google Drive.</p>
+    <p>Read the <a href="privacy.html">privacy policy</a>.</p>
+  </main>
+</body>
+</html>
